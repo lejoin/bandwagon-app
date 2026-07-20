@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">KiwiVM 移动控制台</string>
+    <string name="servers">服务器</string>
+    <string name="activity">动态</string>
+    <string name="mine">我的</string>
+    <string name="add_server">添加服务器</string>
+    <string name="back">‹ 返回</string>
+    <string name="empty_servers">尚未添加服务器\nVEID 和 API Key 只会加密保存在本机</string>
+    <string name="verify_add">验证并添加</string>
+    <string name="verifying">正在验证…</string>
+    <string name="cancel">取消</string>
+</resources>

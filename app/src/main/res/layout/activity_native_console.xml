@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/page_background" android:fitsSystemWindows="true" android:orientation="vertical">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="64dp" android:gravity="center_vertical"
+        android:background="@color/white" android:elevation="3dp" android:paddingHorizontal="18dp">
+        <Button android:id="@+id/backButton" style="?android:attr/borderlessButtonStyle"
+            android:layout_width="76dp" android:layout_height="48dp" android:minWidth="0dp"
+            android:contentDescription="返回" android:gravity="center_vertical" android:padding="0dp"
+            android:text="@string/back" android:textAllCaps="false" android:textSize="16sp"
+            android:textColor="@color/text_primary" android:visibility="gone" />
+        <TextView android:id="@+id/pageTitle" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="@string/servers" android:textColor="@color/text_primary"
+            android:textSize="22sp" android:textStyle="bold" />
+        <ProgressBar android:id="@+id/loading" style="?android:attr/progressBarStyleSmall" android:layout_width="32dp"
+            android:layout_height="32dp" android:visibility="gone" />
+        <Button android:id="@+id/actionButton" android:layout_width="48dp" android:layout_height="48dp"
+            android:background="@drawable/fresh_secondary_button" android:contentDescription="@string/add_server"
+            android:drawableStart="@drawable/ic_add" android:drawableTint="@color/fresh_primary_dark"
+            android:gravity="center" android:minWidth="0dp" android:padding="12dp" />
+    </LinearLayout>
+
+    <ScrollView android:id="@+id/pageScroll" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true"
+        android:overScrollMode="always">
+        <LinearLayout android:id="@+id/content" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:paddingVertical="10dp" />
+    </ScrollView>
+
+    <LinearLayout android:id="@+id/bottomNav" android:layout_width="match_parent" android:layout_height="64dp" android:background="@color/white"
+        android:elevation="8dp" android:gravity="center" android:orientation="horizontal" android:padding="6dp">
+        <Button android:id="@+id/serversTab" style="?android:attr/borderlessButtonStyle" android:layout_width="0dp"
+            android:layout_height="52dp" android:layout_weight="1" android:drawablePadding="0dp"
+            android:drawableTint="@color/fresh_primary_dark" android:drawableTop="@drawable/ic_dns"
+            android:gravity="center" android:minHeight="0dp" android:padding="2dp" android:text="@string/servers"
+            android:textAllCaps="false" android:textColor="@color/fresh_primary_dark" android:textSize="12sp" />
+        <Button android:id="@+id/activityTab" style="?android:attr/borderlessButtonStyle" android:layout_width="0dp"
+            android:layout_height="52dp" android:layout_weight="1" android:drawablePadding="0dp"
+            android:drawableTint="@color/text_secondary" android:drawableTop="@drawable/ic_history"
+            android:gravity="center" android:minHeight="0dp" android:padding="2dp" android:text="@string/activity"
+            android:textAllCaps="false" android:textColor="@color/text_secondary" android:textSize="12sp" />
+        <Button android:id="@+id/settingsTab" style="?android:attr/borderlessButtonStyle" android:layout_width="0dp"
+            android:layout_height="52dp" android:layout_weight="1" android:drawablePadding="0dp"
+            android:drawableTint="@color/text_secondary" android:drawableTop="@drawable/ic_person"
+            android:gravity="center" android:minHeight="0dp" android:padding="2dp" android:text="@string/mine"
+            android:textAllCaps="false" android:textColor="@color/text_secondary" android:textSize="12sp" />
+    </LinearLayout>
+</LinearLayout>
